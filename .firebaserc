@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "wallyg-c778e"
+  },
+  "targets": {
+    "wallyg-c778e": {
+      "hosting": {
+        "mmconsulting": [
+          "mmconsulting-premium-edson"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

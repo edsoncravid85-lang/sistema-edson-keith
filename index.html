@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMConsulting | Consultoria Fiscal e Jurídica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar -->
+        <aside class="sidebar glass">
+            <div class="sidebar-logo">
+                <div class="logo-icon glass" style="width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="cpu" class="gradient-text" style="width: 24px; height: 24px;"></i>
+                </div>
+                <span class="gradient-text">MMConsulting</span>
+            </div>
+            
+            <nav class="nav-links">
+                <a class="nav-link" data-page="dashboard" onclick="window.navigate('dashboard'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span class="nav-text">Visão Geral</span>
+                </a>
+                <a class="nav-link" data-page="calendar" onclick="window.navigate('calendar'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="calendar"></i>
+                    <span class="nav-text">Agenda</span>
+                </a>
+                <a class="nav-link" data-page="atendimento" onclick="window.navigate('atendimento'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="headset"></i>
+                    <span class="nav-text">Atendimento</span>
+                </a>
+                <a class="nav-link" data-page="callcenter" onclick="window.navigate('callcenter'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="phone-call"></i>
+                    <span class="nav-text">Call Center MM</span>
+                </a>
+                <a class="nav-link" data-page="clients" onclick="window.navigate('clients'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="users"></i>
+                    <span class="nav-text">Clientes</span>
+                </a>
+                <a class="nav-link" data-page="processes" onclick="window.navigate('processes'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="layers"></i>
+                    <span class="nav-text">Serviços & Projetos</span>
+                </a>
+                <a class="nav-link" data-page="finance" onclick="window.navigate('finance'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="wallet"></i>
+                    <span class="nav-text">Financeiro Ativo</span>
+                </a>
+                <a class="nav-link" data-page="documents" onclick="window.navigate('documents'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="folder-kanban"></i>
+                    <span class="nav-text">Arquivo Digital</span>
+                </a>
+                <a class="nav-link" data-page="brain" onclick="window.navigate('brain'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="brain"></i>
+                    <span class="nav-text">Inteligência Ativa</span>
+                </a>
+                <a class="nav-link" data-page="settings" onclick="window.navigate('settings'); if(window.innerWidth <= 768) window.toggleMobileSidebar();">
+                    <i data-lucide="settings"></i>
+                    <span class="nav-text">Definições</span>
+                </a>
+            </nav>
+            
+            <div style="margin-top: auto; padding: 20px;" class="glass-card">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--accent-blue); display: flex; align-items: center; justify-content: center; font-weight: bold;">AD</div>
+                    <div class="nav-text">
+                        <div style="font-size: 0.8rem; font-weight: 600;">Administrador Principal</div>
+                        <div style="font-size: 0.7rem; color: var(--text-secondary);">Sessão Iniciada</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+
+        <!-- Header -->
+        <header class="glass">
+            <div class="header-left" style="display: flex; align-items: center; gap: 15px;">
+                <i data-lucide="menu" class="sidebar-toggle" style="cursor: pointer;" onclick="window.toggleMobileSidebar()"></i>
+                <h2 id="page-title">Gestão MMConsulting</h2>
+            </div>
+            <div class="header-right" style="display: flex; gap: 20px; align-items: center;">
+                <div class="glass" style="padding: 10px 18px; border-radius: 50px; display: flex; align-items: center; gap: 12px; cursor: pointer;" onclick="document.getElementById('global-search-header').focus()">
+                    <i data-lucide="search" style="width: 18px; color: var(--text-secondary);"></i>
+                    <input type="text" id="global-search-header" placeholder="Procurar no sistema..." style="background: transparent; border: none; color: white; font-size: 0.85rem; outline: none; width: 150px;">
+                </div>
+                <div class="glass" style="width: 40px; height: 40px; border-radius: 14px; display: flex; align-items: center; justify-content: center; cursor: pointer; position: relative;" onclick="alert('Centro de Notificações: Sem alertas pendentes.')">
+                    <i data-lucide="bell" style="width: 20px;"></i>
+                    <div style="position: absolute; top: 10px; right: 10px; width: 6px; height: 6px; background: #4ade80; border-radius: 50%; box-shadow: 0 0 5px #4ade80;"></div>
+                </div>
+                <div class="glass" style="padding: 8px 12px; border-radius: 10px; display: flex; align-items: center; gap: 8px; font-size: 0.65rem; font-weight: 800; color: #4ade80;">
+                    <div class="status-dot" style="background: #4ade80; box-shadow: 0 0 5px #4ade80;"></div>
+                    SINCRONIZADO
+                </div>
+                <div class="glass" style="width: 40px; height: 40px; border-radius: 14px; display: flex; align-items: center; justify-content: center; cursor: pointer;" onclick="window.navigate('settings')" title="Definições">
+                    <i data-lucide="settings" style="width: 20px;"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main id="main-content">
+            <!-- Strategic Intelligence Briefing (Integrated) -->
+            <div id="ai-briefing" class="ai-briefing-bar fade-in" onclick="window.navigate('brain')" style="cursor: pointer;">
+                <div class="briefing-core">
+                    <div class="pulse-ring"></div>
+                    <i data-lucide="brain-circuit" style="width: 20px; color: var(--accent-blue);"></i>
+                </div>
+                <div class="briefing-content">
+                    <span class="briefing-label">SUGESTÃO ESTRATÉGICA:</span>
+                    <span id="ai-suggestion" class="briefing-text">A analisar fluxos operacionais em tempo real...</span>
+                </div>
+                <div class="briefing-status">
+                    <span class="status-dot"></span>
+                    <span style="font-size: 0.65rem; font-weight: 800; letter-spacing: 1px;">SISTEMA ATIVO</span>
+                </div>
+            </div>
+
+            <div id="page-render">
+                <!-- Page content will be injected here -->
+            </div>
+        </main>
+
+        <!-- Modals -->
+        <div id="modal-overlay" class="modal-overlay">
+            <div class="modal-content glass-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                    <h2 id="modal-title" class="gradient-text">Novo Registo</h2>
+                    <i data-lucide="x" style="cursor: pointer;" onclick="document.getElementById('modal-overlay').classList.remove('active')"></i>
+                </div>
+                <div id="modal-body">
+                    <!-- Form injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
